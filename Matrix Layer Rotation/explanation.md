@@ -1,0 +1,1 @@
+I made this function to rotate the layers of a 2D matrix r times. I treated each layer as a separate list of elements, extracted them in order, and then rotated the elements by calculating their new positions. After rotating, I placed the elements back into their original layer positions in the matrix. Finally, I printed the rotated matrix row by row.

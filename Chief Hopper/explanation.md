@@ -1,0 +1,1 @@
+I made this function to calculate the minimum starting energy needed. I worked backward through the array, and at each step, I added the current value to the energy, divided by two, and rounded up. This ensures that by the time I reach the start, I know the least amount of energy required to complete all steps.
